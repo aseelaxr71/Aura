@@ -9,3 +9,6 @@ function addToCart(price) {
 function checkout() {
     alert("Your total is " + total + " SAR");
 }
+function orderPlacedMessage() {
+    alert('Order Placed Successfully');
+}
